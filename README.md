@@ -1,12 +1,10 @@
-# 楊梅高中館藏公播電影片查詢
+# film
 
-桃園市立楊梅高級中等學校圖書館的館藏公播版電影片查詢網站：影片介紹、官方預告片和 3D 電影院。歡迎師生參觀，請同學推薦影片給任課老師，於課堂共同觀賞。
+- 網站：https://ym1602.github.io/film/
+- 3D 電影院：https://ym1602.github.io/film/3d.html
+- 原本的網址：[Google 版](https://script.google.com/a/macros/ymhs.tyc.edu.tw/s/AKfycbxXm-1Z_R-UF-PCkIFyOa8Al6SUJEugnV-rc7Hu0Rn7LEC6sxRRebLQmoBSf1qjKdULAg/exec)
 
-- **網站（GitHub 版）：** https://ym1602.github.io/film/
-- **3D 電影院：** https://ym1602.github.io/film/3d.html
-- **網站（Google 版）：** [楊梅高中館藏公播電影片查詢](https://script.google.com/a/macros/ymhs.tyc.edu.tw/s/AKfycbxXm-1Z_R-UF-PCkIFyOa8Al6SUJEugnV-rc7Hu0Rn7LEC6sxRRebLQmoBSf1qjKdULAg/exec)
-
-兩個網址的內容相同。
+兩邊內容相同。
 
 ## 著作權
 
